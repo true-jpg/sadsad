@@ -1,0 +1,11 @@
+{
+  "Name": "Car Gears and Speed",
+  "Author": "true-jpg",
+  "Description": "Cars have no practical speed ceiling anymore. Open the context menu on a car: switch gears and tune the motor speed of each gear. Made for People Playground 1.28.80. Requires RE_PPG.",
+  "ModVersion": "1.0",
+  "GameVersion": "1.28.80",
+  "EntryPoint": "Mod.Mod",
+  "Tags": [ "Vehicles" ],
+  "Scripts": [ "script.cs" ],
+  "Active": true
+}
